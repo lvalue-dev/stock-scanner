@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17 11:08",
+  "updated": "2026-12-18 03:39",
   "total_invested": 700000,
-  "total_current": 1808000,
-  "total_pnl": 1108000,
-  "total_pnl_pct": 158.29,
+  "total_current": 1783000,
+  "total_pnl": 1083000,
+  "total_pnl_pct": 154.71,
   "holdings": [
     {
       "code": "005930",
       "name": "삼성전자",
       "qty": 10,
       "avg_price": 70000,
-      "current_price": 180800.0,
-      "pnl": 1108000,
-      "pnl_pct": 158.29
+      "current_price": 178300.0,
+      "pnl": 1083000,
+      "pnl_pct": 154.71
     }
   ]
 }
