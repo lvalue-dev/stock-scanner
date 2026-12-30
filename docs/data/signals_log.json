@@ -1,794 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "009150",
-    "name": "삼성전기",
-    "score": 61,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "단기MA상향돌파"
-    ],
-    "price": 948000.0,
-    "change_pct": -2.07,
-    "target_price": 1051886,
-    "upside_pct": 11.0
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "011070",
-    "name": "LG이노텍",
-    "score": 61,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "단기MA상향돌파"
-    ],
-    "price": 307500.0,
-    "change_pct": -2.38,
-    "target_price": 335101,
-    "upside_pct": 9.0
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "329180",
-    "name": "HD현대중공업",
-    "score": 61,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "단기MA상향돌파"
-    ],
-    "price": 264000.0,
-    "change_pct": 1.34,
-    "target_price": 276071,
-    "upside_pct": 4.6
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "042700",
-    "name": "한미반도체",
-    "score": 61,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "단기MA상향돌파"
-    ],
-    "price": 171500.0,
-    "change_pct": 0.29,
-    "target_price": 187922,
-    "upside_pct": 9.6
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "000720",
-    "name": "현대건설",
-    "score": 61,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "단기MA상향돌파"
-    ],
-    "price": 79200.0,
-    "change_pct": -3.3,
-    "target_price": 87918,
-    "upside_pct": 11.0
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "014680",
-    "name": "한화솔루션",
-    "score": 61,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "단기MA상향돌파"
-    ],
-    "price": 195800.0,
-    "change_pct": -1.06,
-    "target_price": 207698,
-    "upside_pct": 6.1
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "180640",
-    "name": "한진칼",
-    "score": 59,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "스토캐스틱과매도(11)"
-    ],
-    "price": 200000.0,
-    "change_pct": 2.77,
-    "target_price": 280774,
-    "upside_pct": 40.4
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "086280",
-    "name": "현대글로비스",
-    "score": 58,
-    "prediction": "상승 가능성 (관망) 👀",
-    "signals": [
-      "볼린저상단돌파",
-      "이평선정배열",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(86)",
-      "거래량급증(2.1배)"
-    ],
-    "price": 221000.0,
-    "change_pct": 3.27,
-    "target_price": 217672,
-    "upside_pct": -1.5
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "051910",
-    "name": "LG화학",
-    "score": 54,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(93)",
-      "3봉연속상승",
-      "거래량급증(1.6배)"
-    ],
-    "price": 257500.0,
-    "change_pct": 4.04,
-    "target_price": 252046,
-    "upside_pct": -2.1
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "032830",
-    "name": "삼성생명",
-    "score": 53,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(87)"
-    ],
-    "price": 278000.0,
-    "change_pct": 0.72,
-    "target_price": 292250,
-    "upside_pct": 5.1
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "003670",
-    "name": "포스코퓨처엠",
-    "score": 53,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(82)"
-    ],
-    "price": 184800.0,
-    "change_pct": -1.7,
-    "target_price": 193752,
-    "upside_pct": 4.8
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "000810",
-    "name": "삼성화재",
-    "score": 53,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(86)"
-    ],
-    "price": 571000.0,
-    "change_pct": -0.52,
-    "target_price": 589658,
-    "upside_pct": 3.3
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "033780",
-    "name": "KT&G",
-    "score": 53,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "RSI강과매도(34)",
-      "MACD데드크로스",
-      "이평선역배열",
-      "스토캐스틱과매도(12)"
-    ],
-    "price": 168300.0,
-    "change_pct": 0.18,
-    "target_price": 186955,
-    "upside_pct": 11.1
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "010950",
-    "name": "S-Oil",
-    "score": 53,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(91)"
-    ],
-    "price": 103400.0,
-    "change_pct": 2.58,
-    "target_price": 107456,
-    "upside_pct": 3.9
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "011200",
-    "name": "HMM",
-    "score": 50,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "볼린저상단돌파",
-      "이평선정배열",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(93)",
-      "거래량급증(1.7배)"
-    ],
-    "price": 24750.0,
-    "change_pct": 2.91,
-    "target_price": 24626,
-    "upside_pct": -0.5
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "055550",
-    "name": "신한지주",
-    "score": 49,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(97)",
-      "3봉연속상승"
-    ],
-    "price": 93100.0,
-    "change_pct": 2.08,
-    "target_price": 92263,
-    "upside_pct": -0.9
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "316140",
-    "name": "우리금융지주",
-    "score": 49,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(92)",
-      "3봉연속상승"
-    ],
-    "price": 33600.0,
-    "change_pct": 1.05,
-    "target_price": 33391,
-    "upside_pct": -0.6
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "024110",
-    "name": "기업은행",
-    "score": 49,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(99)",
-      "3봉연속상승"
-    ],
-    "price": 19550.0,
-    "change_pct": 1.35,
-    "target_price": 19564,
-    "upside_pct": 0.1
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "373220",
-    "name": "LG에너지솔루션",
-    "score": 48,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(87)"
-    ],
-    "price": 332000.0,
-    "change_pct": 1.84,
-    "target_price": 336222,
-    "upside_pct": 1.3
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "086790",
-    "name": "하나금융지주",
-    "score": 48,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(86)"
-    ],
-    "price": 127100.0,
-    "change_pct": 0.39,
-    "target_price": 128254,
-    "upside_pct": 0.9
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "028260",
-    "name": "삼성물산",
-    "score": 48,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(86)"
-    ],
-    "price": 305000.0,
-    "change_pct": -2.56,
-    "target_price": 315437,
-    "upside_pct": 3.4
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "034730",
-    "name": "SK",
-    "score": 48,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(89)"
-    ],
-    "price": 592000.0,
-    "change_pct": -0.67,
-    "target_price": 612838,
-    "upside_pct": 3.5
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "009540",
-    "name": "HD한국조선해양",
-    "score": 48,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "단기MA상향돌파",
-      "스토캐스틱과매수(89)"
-    ],
-    "price": 256000.0,
-    "change_pct": -1.54,
-    "target_price": 260601,
-    "upside_pct": 1.8
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "105560",
-    "name": "KB금융",
-    "score": 47,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "스토캐스틱과매수(82)"
-    ],
-    "price": 154700.0,
-    "change_pct": 0.0,
-    "target_price": 160783,
-    "upside_pct": 3.9
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "015760",
-    "name": "한국전력",
-    "score": 47,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "스토캐스틱과매수(84)"
-    ],
-    "price": 26800.0,
-    "change_pct": 0.19,
-    "target_price": 28764,
-    "upside_pct": 7.3
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "012330",
-    "name": "현대모비스",
-    "score": 46,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(91)",
-      "거래량급증(2.6배)"
-    ],
-    "price": 378000.0,
-    "change_pct": 9.57,
-    "target_price": 373624,
-    "upside_pct": -1.2
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "267250",
-    "name": "HD현대",
-    "score": 46,
-    "prediction": "중립 ➡️",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(98)",
-      "3봉연속상승",
-      "거래량급증(1.7배)"
-    ],
-    "price": 160300.0,
-    "change_pct": 3.22,
-    "target_price": 152798,
-    "upside_pct": -4.7
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "005930",
-    "name": "삼성전자",
-    "score": 45,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "이평선역배열"
-    ],
-    "price": 182600.0,
-    "change_pct": -2.35,
-    "target_price": 209381,
-    "upside_pct": 14.7
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "035720",
-    "name": "카카오",
-    "score": 45,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "이평선역배열"
-    ],
-    "price": 31150.0,
-    "change_pct": -0.32,
-    "target_price": 32649,
-    "upside_pct": 4.8
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "096770",
-    "name": "SK이노베이션",
-    "score": 45,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "이평선역배열",
-      "스토캐스틱과매수(95)",
-      "3봉연속상승"
-    ],
-    "price": 99200.0,
-    "change_pct": 0.1,
-    "target_price": 108925,
-    "upside_pct": 9.8
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "018260",
-    "name": "삼성SDS",
-    "score": 45,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "볼린저상단돌파",
-      "이평선정배열",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(92)"
-    ],
-    "price": 276000.0,
-    "change_pct": 0.18,
-    "target_price": 275559,
-    "upside_pct": -0.2
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "030200",
-    "name": "KT",
-    "score": 42,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "MACD골든크로스",
-      "이평선역배열",
-      "스토캐스틱과매수(84)"
-    ],
-    "price": 46300.0,
-    "change_pct": 2.09,
-    "target_price": 51864,
-    "upside_pct": 12.0
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "005490",
-    "name": "POSCO홀딩스",
-    "score": 41,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(90)"
-    ],
-    "price": 286500.0,
-    "change_pct": -1.04,
-    "target_price": 286054,
-    "upside_pct": -0.2
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "003550",
-    "name": "LG",
-    "score": 41,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(92)",
-      "3봉연속상승"
-    ],
-    "price": 109000.0,
-    "change_pct": 0.93,
-    "target_price": 106567,
-    "upside_pct": -2.2
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "207940",
-    "name": "삼성바이오로직스",
-    "score": 40,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "이평선역배열",
-      "스토캐스틱과매수(91)",
-      "3봉연속상승"
-    ],
-    "price": 1425000.0,
-    "change_pct": 4.47,
-    "target_price": 1450260,
-    "upside_pct": 1.8
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "035420",
-    "name": "NAVER",
-    "score": 40,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "이평선역배열"
-    ],
-    "price": 163800.0,
-    "change_pct": 0.55,
-    "target_price": 178409,
-    "upside_pct": 8.9
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "017670",
-    "name": "SK텔레콤",
-    "score": 40,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "이평선역배열"
-    ],
-    "price": 71400.0,
-    "change_pct": -1.38,
-    "target_price": 86362,
-    "upside_pct": 21.0
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "004020",
-    "name": "현대제철",
-    "score": 38,
-    "prediction": "매도 고려 📉",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(84)",
-      "거래량급증(1.6배)"
-    ],
-    "price": 31600.0,
-    "change_pct": 0.0,
-    "target_price": 30885,
-    "upside_pct": -2.3
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "000100",
-    "name": "유한양행",
-    "score": 35,
-    "prediction": "매도 신호 🔴",
-    "signals": [
-      "MACD데드크로스"
-    ],
-    "price": 78800.0,
-    "change_pct": -0.13,
-    "target_price": 84303,
-    "upside_pct": 7.0
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "010130",
-    "name": "고려아연",
-    "score": 33,
-    "prediction": "매도 신호 🔴",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(89)"
-    ],
-    "price": 994000.0,
-    "change_pct": -1.78,
-    "target_price": 1006981,
-    "upside_pct": 1.3
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "047050",
-    "name": "포스코인터내셔널",
-    "score": 33,
-    "prediction": "매도 신호 🔴",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(95)"
-    ],
-    "price": 55700.0,
-    "change_pct": -0.18,
-    "target_price": 55056,
-    "upside_pct": -1.2
-  },
-  {
-    "date": "2026-12-09",
-    "time": "09:06",
-    "code": "139480",
-    "name": "이마트",
-    "score": 33,
-    "prediction": "매도 신호 🔴",
-    "signals": [
-      "볼린저상단돌파",
-      "단기MA상향돌파",
-      "스토캐스틱과매수(86)"
-    ],
-    "price": 75100.0,
-    "change_pct": -0.4,
-    "target_price": 72471,
-    "upside_pct": -3.5
-  },
-  {
-    "date": "2026-12-10",
-    "time": "12:34",
-    "code": "090430",
-    "name": "아모레퍼시픽",
-    "score": 73,
-    "prediction": "매수 고려 📈",
-    "signals": [
-      "이평선정배열",
-      "단기MA상향돌파"
-    ],
-    "price": 144300.0,
-    "change_pct": 0.21,
-    "target_price": 150684,
-    "upside_pct": 4.4
-  },
-  {
-    "date": "2026-12-10",
-    "time": "12:34",
-    "code": "006400",
-    "name": "삼성SDI",
-    "score": 66,
-    "prediction": "매수 고려 📈",
-    "signals": [
-      "단기MA상향돌파",
-      "거래량급증(1.7배)"
-    ],
-    "price": 473000.0,
-    "change_pct": 2.16,
-    "target_price": 498385,
-    "upside_pct": 5.4
-  },
-  {
-    "date": "2026-12-10",
-    "time": "12:34",
-    "code": "316140",
-    "name": "우리금융지주",
-    "score": 66,
-    "prediction": "매수 고려 📈",
-    "signals": [
-      "단기MA상향돌파",
-      "거래량급증(1.9배)"
-    ],
-    "price": 32800.0,
-    "change_pct": -1.94,
-    "target_price": 33464,
-    "upside_pct": 2.0
-  },
-  {
-    "date": "2026-12-10",
-    "time": "12:34",
-    "code": "066570",
-    "name": "LG전자",
-    "score": 66,
-    "prediction": "매수 고려 📈",
-    "signals": [
-      "단기MA상향돌파",
-      "거래량급증(2.2배)"
-    ],
-    "price": 153100.0,
-    "change_pct": 2.75,
-    "target_price": 164112,
-    "upside_pct": 7.2
-  },
-  {
-    "date": "2026-12-10",
-    "time": "12:34",
-    "code": "329180",
-    "name": "HD현대중공업",
-    "score": 66,
-    "prediction": "매수 고려 📈",
-    "signals": [
-      "단기MA상향돌파",
-      "거래량급증(1.7배)"
-    ],
-    "price": 264500.0,
-    "change_pct": 0.19,
-    "target_price": 275626,
-    "upside_pct": 4.2
-  },
-  {
-    "date": "2026-12-10",
-    "time": "12:34",
-    "code": "042700",
-    "name": "한미반도체",
-    "score": 66,
-    "prediction": "매수 고려 📈",
-    "signals": [
-      "단기MA상향돌파",
-      "거래량급증(1.7배)"
-    ],
-    "price": 169300.0,
-    "change_pct": -1.28,
-    "target_price": 186200,
-    "upside_pct": 10.0
-  },
-  {
     "date": "2026-12-10",
     "time": "12:34",
     "code": "180640",
@@ -16172,5 +15383,790 @@
     "change_pct": 2.04,
     "target_price": 202118,
     "upside_pct": 9.3
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "011200",
+    "name": "HMM",
+    "score": 75,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "MACD골든크로스",
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(83)"
+    ],
+    "price": 24500.0,
+    "change_pct": 3.38,
+    "target_price": 25002,
+    "upside_pct": 2.0
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "000270",
+    "name": "기아",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 108300.0,
+    "change_pct": -0.73,
+    "target_price": 112065,
+    "upside_pct": 3.5
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "028260",
+    "name": "삼성물산",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 294500.0,
+    "change_pct": -5.0,
+    "target_price": 325435,
+    "upside_pct": 10.5
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "066570",
+    "name": "LG전자",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 167700.0,
+    "change_pct": -1.47,
+    "target_price": 177660,
+    "upside_pct": 5.9
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "032830",
+    "name": "삼성생명",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 265500.0,
+    "change_pct": -3.28,
+    "target_price": 292611,
+    "upside_pct": 10.2
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "267250",
+    "name": "HD현대",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 156200.0,
+    "change_pct": -0.64,
+    "target_price": 167298,
+    "upside_pct": 7.1
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "003550",
+    "name": "LG",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 105100.0,
+    "change_pct": 0.0,
+    "target_price": 111480,
+    "upside_pct": 6.1
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "086280",
+    "name": "현대글로비스",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 229000.0,
+    "change_pct": 1.1,
+    "target_price": 235884,
+    "upside_pct": 3.0
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "161390",
+    "name": "한국타이어앤테크놀로지",
+    "score": 73,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 64200.0,
+    "change_pct": -2.28,
+    "target_price": 68259,
+    "upside_pct": 6.3
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "068270",
+    "name": "셀트리온",
+    "score": 71,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "MACD골든크로스",
+      "볼린저상단돌파",
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(98)",
+      "3봉연속상승"
+    ],
+    "price": 231000.0,
+    "change_pct": 2.9,
+    "target_price": 229216,
+    "upside_pct": -0.8
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "010130",
+    "name": "고려아연",
+    "score": 68,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 966000.0,
+    "change_pct": 1.47,
+    "target_price": 1068397,
+    "upside_pct": 10.6
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "018260",
+    "name": "삼성SDS",
+    "score": 68,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파"
+    ],
+    "price": 293500.0,
+    "change_pct": -0.68,
+    "target_price": 324467,
+    "upside_pct": 10.6
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "033780",
+    "name": "KT&G",
+    "score": 66,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "RSI과매도(35)",
+      "MACD골든크로스",
+      "이평선역배열",
+      "3봉연속상승"
+    ],
+    "price": 160600.0,
+    "change_pct": 0.5,
+    "target_price": 172424,
+    "upside_pct": 7.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "034730",
+    "name": "SK",
+    "score": 65,
+    "prediction": "매수 고려 📈",
+    "signals": [
+      "볼린저하단근접",
+      "스토캐스틱과매도(10)"
+    ],
+    "price": 517000.0,
+    "change_pct": -1.71,
+    "target_price": 607403,
+    "upside_pct": 17.5
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "005380",
+    "name": "현대차",
+    "score": 61,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "단기MA상향돌파"
+    ],
+    "price": 317000.0,
+    "change_pct": -0.31,
+    "target_price": 331667,
+    "upside_pct": 4.6
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "035720",
+    "name": "카카오",
+    "score": 61,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "단기MA상향돌파",
+      "스토캐스틱과매수(84)",
+      "3봉연속상승"
+    ],
+    "price": 31700.0,
+    "change_pct": 1.12,
+    "target_price": 32465,
+    "upside_pct": 2.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "015760",
+    "name": "한국전력",
+    "score": 61,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "단기MA상향돌파"
+    ],
+    "price": 27150.0,
+    "change_pct": -1.45,
+    "target_price": 28273,
+    "upside_pct": 4.1
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "017670",
+    "name": "SK텔레콤",
+    "score": 61,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "단기MA상향돌파"
+    ],
+    "price": 74500.0,
+    "change_pct": 0.0,
+    "target_price": 75650,
+    "upside_pct": 1.5
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "030200",
+    "name": "KT",
+    "score": 61,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "단기MA상향돌파"
+    ],
+    "price": 47150.0,
+    "change_pct": -1.05,
+    "target_price": 48299,
+    "upside_pct": 2.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "011070",
+    "name": "LG이노텍",
+    "score": 61,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "단기MA상향돌파"
+    ],
+    "price": 351000.0,
+    "change_pct": -2.09,
+    "target_price": 363756,
+    "upside_pct": 3.6
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "329180",
+    "name": "HD현대중공업",
+    "score": 61,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "단기MA상향돌파"
+    ],
+    "price": 280500.0,
+    "change_pct": -0.88,
+    "target_price": 287294,
+    "upside_pct": 2.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "051910",
+    "name": "LG화학",
+    "score": 60,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(81)",
+      "3봉연속상승"
+    ],
+    "price": 287250.0,
+    "change_pct": 2.77,
+    "target_price": 292097,
+    "upside_pct": 1.7
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "139480",
+    "name": "이마트",
+    "score": 60,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(85)",
+      "3봉연속상승"
+    ],
+    "price": 77000.0,
+    "change_pct": 3.91,
+    "target_price": 78042,
+    "upside_pct": 1.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "004020",
+    "name": "현대제철",
+    "score": 60,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(93)",
+      "3봉연속상승"
+    ],
+    "price": 32500.0,
+    "change_pct": 2.36,
+    "target_price": 33423,
+    "upside_pct": 2.8
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "009540",
+    "name": "HD한국조선해양",
+    "score": 60,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(87)"
+    ],
+    "price": 273500.0,
+    "change_pct": 0.18,
+    "target_price": 278269,
+    "upside_pct": 1.7
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "000100",
+    "name": "유한양행",
+    "score": 58,
+    "prediction": "상승 가능성 (관망) 👀",
+    "signals": [
+      "MACD골든크로스",
+      "이평선역배열",
+      "3봉연속상승"
+    ],
+    "price": 78200.0,
+    "change_pct": 3.03,
+    "target_price": 80895,
+    "upside_pct": 3.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "012330",
+    "name": "현대모비스",
+    "score": 57,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(93)"
+    ],
+    "price": 459750.0,
+    "change_pct": -0.7,
+    "target_price": 487302,
+    "upside_pct": 6.0
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "373220",
+    "name": "LG에너지솔루션",
+    "score": 56,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "단기MA상향돌파",
+      "스토캐스틱과매수(83)",
+      "3봉연속상승"
+    ],
+    "price": 364500.0,
+    "change_pct": 2.82,
+    "target_price": 373089,
+    "upside_pct": 2.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "005490",
+    "name": "POSCO홀딩스",
+    "score": 56,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "단기MA상향돌파",
+      "스토캐스틱과매수(89)",
+      "3봉연속상승"
+    ],
+    "price": 291000.0,
+    "change_pct": 3.01,
+    "target_price": 292722,
+    "upside_pct": 0.6
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "003670",
+    "name": "포스코퓨처엠",
+    "score": 53,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "3봉연속상승"
+    ],
+    "price": 183700.0,
+    "change_pct": 2.28,
+    "target_price": 193274,
+    "upside_pct": 5.2
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "000810",
+    "name": "삼성화재",
+    "score": 53,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "단기MA상향돌파",
+      "스토캐스틱과매수(92)"
+    ],
+    "price": 601000.0,
+    "change_pct": -0.17,
+    "target_price": 621429,
+    "upside_pct": 3.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "096770",
+    "name": "SK이노베이션",
+    "score": 53,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "이평선역배열",
+      "3봉연속상승"
+    ],
+    "price": 99100.0,
+    "change_pct": 2.16,
+    "target_price": 100863,
+    "upside_pct": 1.8
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "047050",
+    "name": "포스코인터내셔널",
+    "score": 53,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "볼린저상단돌파",
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(92)"
+    ],
+    "price": 57900.0,
+    "change_pct": 5.46,
+    "target_price": 58180,
+    "upside_pct": 0.5
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "010950",
+    "name": "S-Oil",
+    "score": 53,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "이평선역배열",
+      "3봉연속상승"
+    ],
+    "price": 99500.0,
+    "change_pct": 1.12,
+    "target_price": 105160,
+    "upside_pct": 5.7
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "180640",
+    "name": "한진칼",
+    "score": 53,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "RSI과매도(39)",
+      "MACD데드크로스",
+      "스토캐스틱과매도(19)"
+    ],
+    "price": 166900.0,
+    "change_pct": -0.48,
+    "target_price": 253054,
+    "upside_pct": 51.6
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "006400",
+    "name": "삼성SDI",
+    "score": 50,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "MACD골든크로스",
+      "이평선역배열"
+    ],
+    "price": 468500.0,
+    "change_pct": -0.43,
+    "target_price": 498754,
+    "upside_pct": 6.5
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "009150",
+    "name": "삼성전기",
+    "score": 50,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "MACD데드크로스",
+      "볼린저하단돌파",
+      "이평선역배열",
+      "스토캐스틱과매도(3)"
+    ],
+    "price": 872000.0,
+    "change_pct": -5.32,
+    "target_price": 1032756,
+    "upside_pct": 18.4
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "000720",
+    "name": "현대건설",
+    "score": 48,
+    "prediction": "중립 ➡️",
+    "signals": [
+      "단기MA상향돌파",
+      "스토캐스틱과매수(84)"
+    ],
+    "price": 90200.0,
+    "change_pct": -3.32,
+    "target_price": 93181,
+    "upside_pct": 3.3
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "000660",
+    "name": "SK하이닉스",
+    "score": 45,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "MACD데드크로스",
+      "볼린저하단근접",
+      "이평선역배열",
+      "스토캐스틱과매도(4)"
+    ],
+    "price": 1110000.0,
+    "change_pct": -4.06,
+    "target_price": 1321755,
+    "upside_pct": 19.1
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "207940",
+    "name": "삼성바이오로직스",
+    "score": 45,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "볼린저상단돌파",
+      "이평선정배열",
+      "단기MA상향돌파",
+      "스토캐스틱과매수(98)"
+    ],
+    "price": 1585000.0,
+    "change_pct": 8.04,
+    "target_price": 1550560,
+    "upside_pct": -2.2
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "005930",
+    "name": "삼성전자",
+    "score": 40,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "이평선역배열"
+    ],
+    "price": 175400.0,
+    "change_pct": -3.15,
+    "target_price": 196455,
+    "upside_pct": 12.0
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "035420",
+    "name": "NAVER",
+    "score": 40,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "이평선역배열"
+    ],
+    "price": 156100.0,
+    "change_pct": -1.01,
+    "target_price": 169311,
+    "upside_pct": 8.5
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "105560",
+    "name": "KB금융",
+    "score": 40,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "이평선역배열"
+    ],
+    "price": 142400.0,
+    "change_pct": -1.66,
+    "target_price": 156320,
+    "upside_pct": 9.8
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "086790",
+    "name": "하나금융지주",
+    "score": 40,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "이평선역배열"
+    ],
+    "price": 113600.0,
+    "change_pct": -1.3,
+    "target_price": 129299,
+    "upside_pct": 13.8
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "316140",
+    "name": "우리금융지주",
+    "score": 40,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "이평선역배열"
+    ],
+    "price": 30100.0,
+    "change_pct": -1.47,
+    "target_price": 33492,
+    "upside_pct": 11.3
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "090430",
+    "name": "아모레퍼시픽",
+    "score": 39,
+    "prediction": "매도 고려 📉",
+    "signals": [
+      "MACD데드크로스"
+    ],
+    "price": 134800.0,
+    "change_pct": 1.66,
+    "target_price": 147005,
+    "upside_pct": 9.1
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "014680",
+    "name": "한화솔루션",
+    "score": 33,
+    "prediction": "매도 신호 🔴",
+    "signals": [
+      "MACD데드크로스",
+      "이평선역배열",
+      "3봉연속상승"
+    ],
+    "price": 186200.0,
+    "change_pct": 0.7,
+    "target_price": 200469,
+    "upside_pct": 7.7
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:39",
+    "code": "042700",
+    "name": "한미반도체",
+    "score": 29,
+    "prediction": "매도 신호 🔴",
+    "signals": [
+      "MACD데드크로스",
+      "이평선역배열"
+    ],
+    "price": 160200.0,
+    "change_pct": -2.26,
+    "target_price": 183348,
+    "upside_pct": 14.4
   }
 ]
